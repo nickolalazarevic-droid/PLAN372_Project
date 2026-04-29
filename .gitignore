@@ -1,3 +1,17 @@
-1992-2021 Data/
-NLCD_f411f09a-36cb-4815-9c9a-f4b429aa8290/
+
+.DS_Store
+
+.Rproj.user/
+
+.Rhistory
+
+.RData
+
+*.Rproj
+
+_files/
+
+.quarto/
+
 *.zip
+
